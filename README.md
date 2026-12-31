@@ -2,7 +2,7 @@
 
 An open research prototype exploring how demand forecasts translate into inventory decisions under demand shifts and supplier disruption. It combines a reproducible synthetic retail benchmark, comparative ML policies, risk scoring, validation-set explainability, and an offline business-intelligence dashboard.
 
-**Status:** research prototype v0.1.0 · synthetic data only · not a production planning system.
+**Status:** research prototype v0.1.1 · synthetic data only · not a production planning system.
 
 ## What it does
 
