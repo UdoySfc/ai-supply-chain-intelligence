@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the repository and version. Confirm contributor metadata before public release."
+title: "AI Supply Chain Intelligence & Resilience Platform"
+type: software
+authors:
+  - name: "Supply Chain Intelligence Project Contributors"
+version: 0.1.0
+repository-code: "https://github.com/UdoySfc/ai-supply-chain-intelligence"
+license: MIT
+keywords:
+  - supply chain
+  - demand forecasting
+  - decision analytics
+  - reproducible research

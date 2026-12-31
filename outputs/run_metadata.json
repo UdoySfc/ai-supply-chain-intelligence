@@ -1,0 +1,85 @@
+{
+  "feature_importance": [
+    {
+      "feature": "mean4",
+      "mae_increase": 14.716450380572704,
+      "std": 0.3136519206901401
+    },
+    {
+      "feature": "promo",
+      "mae_increase": 4.087632786364699,
+      "std": 0.15734101738600498
+    },
+    {
+      "feature": "mean13",
+      "mae_increase": 3.848271659658198,
+      "std": 0.22211503139921138
+    },
+    {
+      "feature": "lag52",
+      "mae_increase": 1.4374652912641253,
+      "std": 0.10857189374396624
+    },
+    {
+      "feature": "week_cos",
+      "mae_increase": 1.2707940948092475,
+      "std": 0.06449797968551049
+    },
+    {
+      "feature": "sku",
+      "mae_increase": 0.7680808914847347,
+      "std": 0.0819486737793873
+    },
+    {
+      "feature": "lag4",
+      "mae_increase": 0.3135951560329344,
+      "std": 0.03250823870449875
+    },
+    {
+      "feature": "lag1",
+      "mae_increase": 0.24031667319208302,
+      "std": 0.03896486802020834
+    },
+    {
+      "feature": "week_sin",
+      "mae_increase": 0.1252833617058517,
+      "std": 0.026270572696629024
+    },
+    {
+      "feature": "store",
+      "mae_increase": 0.02676417065600365,
+      "std": 0.007968260222218422
+    },
+    {
+      "feature": "price",
+      "mae_increase": 0.014506137579521372,
+      "std": 0.032364438765605734
+    },
+    {
+      "feature": "disruption_lag",
+      "mae_increase": 0.0003807286170658841,
+      "std": 0.00025328043892661016
+    },
+    {
+      "feature": "lead_lag",
+      "mae_increase": -0.004509056437385794,
+      "std": 0.015594503238674106
+    }
+  ],
+  "seed": 42,
+  "train_rows": 2496,
+  "validation_rows": 1248,
+  "test_rows": 1248,
+  "train_end": 104,
+  "validation_end": 130,
+  "quantile": 0.8,
+  "buffer": 7.664015624306086,
+  "shortage_cost": 4,
+  "surplus_cost": 1,
+  "risk": {
+    "roc_auc": 0.5162708581936266,
+    "brier": 0.1360491924495153,
+    "event_rate": 0.15544871794871795,
+    "baseline_brier": 0.13544507750862922
+  }
+}
