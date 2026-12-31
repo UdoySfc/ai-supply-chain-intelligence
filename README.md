@@ -96,7 +96,7 @@ CITATION.cff                       Software citation metadata
 
 ## Research connections
 
-This is an independent prototype inspired by related research, **not the original authors' published implementation or a reproduction of their reported numerical findings**.
+This project builds upon our published research in artificial intelligence, machine learning, supply chain optimization, and project risk management. **It translates related research concepts into practical applications through an independently developed software prototype**.
 
 - Saha et al., *Artificial Intelligence and Machine Learning in U.S. Business: Applications, Adoption Challenges and Implications for Strategic Decision-Making*. [DOI: 10.58812/esiscs.v2i01.1337](https://doi.org/10.58812/esiscs.v2i01.1337).
 - Sayeed et al., *Artificial Intelligence Models for End-to-End Supply Chain Optimization*. [DOI: 10.1109/I3CTCON68242.2026.11507407](https://doi.org/10.1109/I3CTCON68242.2026.11507407).
